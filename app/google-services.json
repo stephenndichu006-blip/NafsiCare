@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376916454784",
+    "project_id": "nafsicare-80bcb",
+    "storage_bucket": "nafsicare-80bcb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376916454784:android:b6182ff8d20a06e58c2565",
+        "android_client_info": {
+          "package_name": "com.stephen.nafsicare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa7surgFGER_ocNIB_isNOecCQGNYyZW8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
